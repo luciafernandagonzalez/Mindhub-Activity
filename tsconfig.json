@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    /* Paths */
+    "rootDir": "./",
+    "outDir": "./dist",
+
+    /* Módulos */
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "verbatimModuleSyntax": false,
+    "isolatedModules": true,
+
+    /* Target y entorno */
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM"],
+
+    /* Salida (solo JS, sin .d.ts ni .map) */
+    "sourceMap": false,
+    "declaration": false,
+    "declarationMap": false,
+
+    /* Recomendadas */
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["activity1/**/*", "activity2/**/*", "activity3/**/*"]
+}
